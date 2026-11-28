@@ -1,8 +1,8 @@
 # Foodie - Food Delivery Website
 
-**Web Dev I - Lab Assignment 5 (Capstone: Responsive Website Project)**
-**Theme:** Food Delivery App
-**Made by:** Namah Bhagat (Roll No. 2601730024)
+- **Project:** Web Dev I - Lab Assignment 5 (Capstone: Responsive Website Project)
+- **Theme:** Food Delivery App
+- **Made by:** Namah Bhagat (Roll No. 2601730024)
 
 ## About
 Foodie is a static, responsive food delivery website made with only HTML5 and CSS3 (no JavaScript).
@@ -39,8 +39,13 @@ Foodie is a static, responsive food delivery website made with only HTML5 and CS
 3. Or use the "Live Server" extension in VS Code
 
 ## Screenshots
-- `screenshot-desktop.png`
-- `screenshot-mobile.png`
+**Desktop view**
+
+![Desktop screenshot](screenshot-desktop.png)
+
+**Mobile view**
+
+![Mobile screenshot](screenshot-mobile.png)
 
 ## Credits
 Images from Unsplash / Pexels. Font: Montserrat (Google Fonts).
