@@ -41,11 +41,11 @@ Foodie is a static, responsive food delivery website made with only HTML5 and CS
 ## Screenshots
 **Desktop view**
 
-![Desktop screenshot](screenshot-desktop.png)
+![Desktop screenshot](screenshot-desktop.jpg)
 
 **Mobile view**
 
-![Mobile screenshot](screenshot-mobile.png)
+![Mobile screenshot](screenshot-mobile.jpg)
 
 ## Credits
 Images from Unsplash / Pexels. Font: Montserrat (Google Fonts).
